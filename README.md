@@ -1,5 +1,7 @@
 # ZK-ROLLUP-RAIDER
 
+![CI](https://github.com/loxlid/zk-rollup-raider/actions/workflows/ci.yml/badge.svg) ![Circom](https://img.shields.io/badge/Circom-2.1.9-1f6feb) ![Solidity](https://img.shields.io/badge/Solidity-0.8.20-363636?logo=solidity&logoColor=white) ![Foundry](https://img.shields.io/badge/Foundry-tested-success) ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 A minimal **zk-rollup core** plus an **attack simulator**. The rollup batches token transfers off-chain, transitions a **Poseidon Merkle state root** from `oldRoot` to `newRoot`, and posts a **Groth16 validity proof**. The simulator demonstrates how a rollup that verifies a *valid* proof but forgets to *bind* it to the live state can be drained — and shows the two-line fix.
 
 > 🧪 **Educational / intentionally-vulnerable.** `Rollup.sol` is broken on purpose. This repo exists to teach two classic rollup bugs and is not production code. See the disclaimer at the bottom.
