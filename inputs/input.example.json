@@ -1,0 +1,33 @@
+{
+  "_comment": "High-level prover input for state_transition.circom (DEPTH=20, BATCH=2). The proof attests that applying these 2 transfers to `oldRoot` yields `newRoot`, with `batchHash` committing to (senderPubkey, recipientPubkey, amount) per transfer. For a real witness, supply each account's pre-state leaf fields plus its Merkle path. The arrays below are placeholder zeros sized to the circuit; regenerate them from an actual state tree with scripts/generate-proof.js. Public signals (in order): [oldRoot, newRoot, batchHash].",
+
+  "oldRoot": "0",
+  "newRoot": "0",
+  "batchHash": "0",
+
+  "senderPubkey": ["1", "2"],
+  "senderBalance": ["1000", "500"],
+  "senderNonce": ["0", "0"],
+  "senderPathElements": [
+    ["0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0"],
+    ["0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0"]
+  ],
+  "senderPathIndices": [
+    ["0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0"],
+    ["0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0"]
+  ],
+
+  "recipientPubkey": ["2", "3"],
+  "recipientBalance": ["0", "0"],
+  "recipientNonce": ["0", "0"],
+  "recipientPathElements": [
+    ["0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0"],
+    ["0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0"]
+  ],
+  "recipientPathIndices": [
+    ["0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0"],
+    ["0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0","0"]
+  ],
+
+  "amount": ["100", "50"]
+}
